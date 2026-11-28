@@ -1,0 +1,35 @@
+@import "tailwindcss";
+
+@theme {
+  --color-nfc-gold: #D58002;
+  --color-nfc-gold-deep: #A85F00;
+  --color-nfc-gold-highlight: #FCC002;
+  --color-nfc-red: #C9232C;
+  --color-nfc-black: #101010;
+  --color-nfc-surface: #F5F5F5;
+
+  --font-display: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --font-sans: "Public Sans", system-ui, -apple-system, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    color: #101010;
+    background-color: #ffffff;
+    scroll-behavior: smooth;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: var(--font-display);
+  }
+
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+.text-balance {
+  text-wrap: balance;
+}

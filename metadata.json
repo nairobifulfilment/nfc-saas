@@ -1,0 +1,8 @@
+{
+  "name": "Nairobi Fulfilment Center (NFC)",
+  "description": "International e-commerce fulfilment, warehousing, courier delivery, Cash on Delivery (COD) reconciliation, and global merchant settlement platform in Nairobi, Kenya.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

@@ -1,0 +1,1462 @@
+# MASTER ENTERPRISE BUILD COMMAND
+# NAIROBI FULFILMENT CENTER (NFC)
+## International E-Commerce Fulfilment, Logistics & Financial Settlement Ecosystem
+
+**Official website:** https://nfc.co.ke  
+**Company:** Nairobi Fulfilment Center (NFC)  
+**Brand tagline:** STORE • FULFIL • DELIVER  
+**Operational headquarters:** Nairobi, Kenya  
+**Primary market:** International e-commerce businesses selling into Kenya  
+**Secondary market:** Kenyan businesses and regional East African merchants
+
+---
+
+# 1. PROJECT VISION
+
+Transform Nairobi Fulfilment Center into a premium international e-commerce fulfilment, third-party logistics (3PL), courier and financial settlement company.
+
+This is not simply a corporate website redesign.
+
+Build a connected, enterprise-grade business ecosystem comprising:
+
+1. International corporate website.
+2. International merchant acquisition.
+3. Merchant onboarding and CRM.
+4. Merchant relationship management.
+5. Warehouse Management System (WMS).
+6. Inventory Management System (IMS).
+7. Order Management System (OMS).
+8. E-commerce fulfilment operations.
+9. Courier and last-mile delivery management.
+10. Driver and rider application.
+11. Customer call centre and order confirmation.
+12. Shipment tracking.
+13. Cash on Delivery (COD) management.
+14. Merchant financial reconciliation.
+15. International merchant remittance.
+16. Returns and reverse logistics.
+17. Integrations and APIs.
+18. Financial reporting and analytics.
+19. Administration and role-based access control.
+20. Enterprise reporting and business intelligence.
+
+The final product must be a functioning business operating system, not a static website, dashboard demonstration or collection of disconnected screens.
+
+# 2. CORE BUSINESS POSITIONING
+
+NFC must be positioned as:
+
+**Your Gateway to the Kenyan E-Commerce Market.**
+
+Primary proposition:
+
+**Sell in Kenya Without Building Your Own Local Logistics Infrastructure.**
+
+Supporting message:
+
+Nairobi Fulfilment Center enables international e-commerce businesses to enter and serve the Kenyan market without independently establishing their own warehouse, fulfilment department, call centre, delivery fleet or local operational infrastructure.
+
+Merchants send inventory to Nairobi. NFC receives, inspects, records, stores and manages the inventory, integrates orders, confirms customers, picks and packs products, dispatches deliveries, collects payments, manages returns and reconciles merchant settlements.
+
+The international merchant manages their business remotely while NFC manages the agreed local fulfilment and logistics operations.
+
+The proposition should be especially compelling to businesses in China, Nigeria, Ghana, the United States, Russia, Ukraine, Tunisia, Morocco, Senegal, Benin, the UAE, Europe and other international markets.
+
+Do not imply that NFC has offices, warehouses or employees in these countries.
+
+Nairobi is the principal operational origin for Kenyan fulfilment and dispatch.
+
+Do not make blanket legal promises that merchants never need Kenyan registration, tax registration or import approvals. Explain that these obligations depend on the merchant's business model, products and applicable laws.
+
+# 3. OFFICIAL BRAND IDENTITY
+
+The attached NFC logo is the official and authoritative brand asset.
+
+Use it without changing its design, proportions, lettering, symbol or original appearance.
+
+Brand colours:
+
+- Primary gold: metallic gold.
+- Secondary: deep red.
+- Black: primary contrast and typography.
+- White: clean corporate backgrounds.
+- Warm grey: dashboard and operational surfaces.
+
+Suggested design palette:
+
+- Gold: #D58002
+- Deep gold: #A85F00
+- Highlight gold: #FCC002
+- Red: #C9232C
+- Black: #101010
+- White: #FFFFFF
+- Light grey: #F5F5F5
+
+These are initial design tokens and may be refined to match the supplied artwork.
+
+Do not introduce Deliveroo's former blue/red branding.
+
+Do not redesign the logo.
+
+Use the official NFC identity consistently across:
+
+- Public website.
+- Merchant portal.
+- Admin portal.
+- Driver application.
+- Login screens.
+- Tracking pages.
+- Invoices.
+- Warehouse documents.
+- Merchant statements.
+- Emails.
+- Notifications.
+- Reports.
+- Digital documents.
+
+## Design direction
+
+Create a premium international corporate identity comparable in presentation quality to established global logistics and fulfilment technology companies.
+
+Use:
+
+- Sophisticated gold and black branding.
+- Controlled red accents.
+- Strong typography.
+- High-quality real-world warehouse photography.
+- International logistics imagery.
+- Professional maps and data visualisations.
+- Clean corporate navigation.
+- Premium enterprise dashboard layouts.
+- Subtle animations.
+- Excellent desktop, tablet and mobile responsiveness.
+
+Avoid:
+
+- Excessive gradients.
+- Cartoon illustrations.
+- Generic AI-generated website templates.
+- Overcrowded dashboards.
+- Excessive rounded cards.
+- Fake operational data.
+- Fake client logos.
+- Fake testimonials.
+- Unsupported performance statistics.
+- Unverified certifications.
+
+# 4. TWO CONNECTED PRODUCTS
+
+## PRODUCT A: NFC INTERNATIONAL CORPORATE WEBSITE
+
+The website is responsible for:
+
+- International customer acquisition.
+- Corporate brand positioning.
+- Service presentation.
+- SEO.
+- Lead generation.
+- International merchant applications.
+- Courier enquiries.
+- Fulfilment quotations.
+- Customer support.
+- Shipment tracking.
+- Merchant login.
+
+## PRODUCT B: NFC ENTERPRISE OPERATIONS PLATFORM
+
+The platform is responsible for the actual business operations:
+
+- Merchant management.
+- Inventory.
+- Receiving.
+- Warehousing.
+- Order processing.
+- Call centre.
+- Picking.
+- Packing.
+- Dispatch.
+- Courier management.
+- Delivery.
+- COD.
+- Finance.
+- International remittance.
+- Returns.
+- Customer service.
+- Integrations.
+- Reporting.
+
+These products must share secure, consistent data architecture without exposing operational information to public website visitors.
+
+# 5. CORPORATE WEBSITE STRUCTURE
+
+Create the following pages.
+
+### Main navigation
+
+1. Home
+2. International Fulfilment
+3. Enter the Kenyan Market
+4. E-Commerce Fulfilment
+5. Warehousing & 3PL
+6. Inventory Management
+7. Courier Services
+8. COD & Merchant Payments
+9. Industries
+10. Technology & Integrations
+11. About NFC
+12. Resources
+13. Contact
+
+Prominent actions:
+
+- Start Selling in Kenya.
+- Get a Fulfilment Quote.
+- Become a Merchant.
+- Book a Courier.
+- Track a Shipment.
+- Merchant Login.
+
+# 6. HOMEPAGE — INTERNATIONAL CORPORATE POSITIONING
+
+The homepage must immediately communicate that NFC provides local Kenyan infrastructure for international businesses.
+
+### Hero section
+
+Headline:
+
+**Sell in Kenya. We Handle Everything on the Ground.**
+
+Supporting headline:
+
+**Your International E-Commerce Fulfilment Partner in Nairobi.**
+
+Description:
+
+Expand into Kenya without building your own local warehouse, fulfilment team or delivery operation. NFC connects international merchants to local inventory management, order fulfilment, customer confirmation, last-mile delivery, Cash on Delivery and merchant settlements through one integrated logistics ecosystem.
+
+Primary CTA:
+
+START SELLING IN KENYA
+
+Secondary CTA:
+
+GET A FULFILMENT QUOTE
+
+Trust statement:
+
+Nairobi-based operations | International merchant onboarding | End-to-end fulfilment | COD reconciliation
+
+Use a powerful corporate hero image featuring a modern warehouse, international parcels, inventory operations and logistics infrastructure.
+
+Do not use restaurant or food-delivery imagery.
+
+### Homepage section 2: The international market-entry problem
+
+Headline:
+
+**Entering Kenya Shouldn't Mean Building Another Business.**
+
+Explain the infrastructure international merchants would otherwise need:
+
+- Local warehouse.
+- Warehouse personnel.
+- Inventory control.
+- Order management.
+- Customer confirmation.
+- Local telephone support.
+- Courier relationships.
+- Last-mile delivery.
+- COD collection.
+- Financial reconciliation.
+- Returns management.
+
+Show how NFC provides the agreed services through one operational partner.
+
+### Homepage section 3: The complete NFC solution
+
+Present four major service divisions:
+
+1. International E-Commerce Fulfilment.
+2. Warehousing and Inventory Management.
+3. Courier and Last-Mile Delivery.
+4. COD Collection and Merchant Settlements.
+
+### Homepage section 4: How it works
+
+Create a professional process visualisation:
+
+INTERNATIONAL MERCHANT
+↓
+INVENTORY SHIPMENT TO KENYA
+↓
+NAIROBI GOODS RECEIVING
+↓
+INSPECTION AND STOCK REGISTRATION
+↓
+WAREHOUSING
+↓
+ORDER INTEGRATION
+↓
+CUSTOMER CONFIRMATION
+↓
+PICKING AND PACKING
+↓
+DISPATCH
+↓
+LAST-MILE DELIVERY
+↓
+PAYMENT COLLECTION
+↓
+FINANCIAL RECONCILIATION
+↓
+INTERNATIONAL MERCHANT REMITTANCE
+
+### Homepage section 5: International merchants
+
+Headline:
+
+**Your Business Can Be Anywhere. Your Fulfilment Can Be in Nairobi.**
+
+Explain that international merchants can manage sales from their home countries while NFC handles the agreed Kenyan physical operations.
+
+Target:
+
+- China.
+- Nigeria.
+- Ghana.
+- USA.
+- UK.
+- UAE.
+- Russia.
+- Ukraine.
+- Tunisia.
+- Morocco.
+- Senegal.
+- Benin.
+- Other African countries.
+- Europe.
+- Asia.
+- Global markets.
+
+Provide an international merchant application.
+
+### Homepage section 6: Operational visibility
+
+Show how merchants can remotely monitor:
+
+- Inventory.
+- Incoming stock.
+- Available quantities.
+- Orders.
+- Order processing.
+- Dispatch.
+- Delivery.
+- Failed deliveries.
+- COD.
+- Returns.
+- Settlement balances.
+
+### Homepage section 7: Financial settlements
+
+Headline:
+
+**Sell Locally. Collect Locally. Receive Your Money Internationally.**
+
+Explain the process of collecting payments from Kenyan customers, reconciling collections and remitting approved merchant balances through supported financial channels.
+
+### Homepage section 8: Courier services
+
+Present independent courier and business delivery services alongside fulfilment.
+
+### Homepage section 9: Industries
+
+Include:
+
+- Fashion and apparel.
+- Beauty and cosmetics.
+- Health and wellness.
+- Consumer electronics.
+- Accessories.
+- Home and lifestyle.
+- FMCG.
+- Books and stationery.
+- Wholesale.
+- Retail distribution.
+
+Only accept and advertise product categories that satisfy applicable legal and operational requirements.
+
+### Homepage section 10: FAQs
+
+Include international onboarding, stock shipping, customs, warehouse receiving, order integration, delivery, COD, remittance, returns and pricing questions.
+
+### Homepage section 11: Conversion
+
+Headline:
+
+**Ready to Enter the Kenyan Market?**
+
+CTA:
+
+START YOUR NFC MERCHANT APPLICATION.
+
+# 7. INTERNATIONAL MERCHANT ACQUISITION
+
+Create a dedicated international merchant landing page.
+
+URL:
+
+/international-ecommerce-fulfilment/
+
+Headline:
+
+**Your Kenyan E-Commerce Operation, Managed from Nairobi.**
+
+Explain that merchants can outsource the local operational infrastructure instead of building an independent operation.
+
+### Merchant onboarding journey
+
+1. Merchant submits an international enquiry.
+2. NFC reviews the business and product categories.
+3. Merchant provides business and KYC information.
+4. NFC issues a quotation and service proposal.
+5. Commercial agreement is signed.
+6. Inventory transportation and customs arrangements are confirmed.
+7. Goods arrive at the Nairobi receiving facility after appropriate clearance.
+8. NFC issues a Goods Received Note.
+9. Products are inspected and registered.
+10. Inventory is allocated to the merchant.
+11. Merchant connects their online store or submits orders.
+12. Orders are confirmed and processed.
+13. Products are picked, packed and dispatched.
+14. Customers receive deliveries.
+15. COD and digital collections are reconciled.
+16. Returns are managed.
+17. Merchant receives statements and approved remittances.
+
+### Important merchant responsibilities
+
+Explain clearly:
+
+- International freight arrangements.
+- Import documentation.
+- Customs clearance.
+- Applicable taxes and duties.
+- Product compliance.
+- Prohibited and restricted products.
+- Merchant ownership of stock.
+- Insurance and risk allocation.
+- Payment and remittance conditions.
+
+NFC must not represent itself as a licensed customs broker unless that capability is independently verified.
+
+### International onboarding form
+
+Capture:
+
+- Country.
+- Business name.
+- Trading name.
+- Website.
+- Contact person.
+- Email.
+- Telephone and country code.
+- Product categories.
+- Estimated monthly orders.
+- Current stock location.
+- Expected inventory shipment.
+- SKU count.
+- Storage requirements.
+- Delivery requirements.
+- COD requirements.
+- Preferred settlement currency.
+- Preferred settlement method.
+- Additional information.
+
+Automatically create a CRM lead.
+
+# 8. COMPLETE WAREHOUSING AND INVENTORY MANAGEMENT
+
+Build a proper Warehouse Management System.
+
+### Inbound receiving
+
+Include:
+
+- Advance Shipment Notice.
+- Supplier information.
+- Merchant ownership.
+- Shipment reference.
+- Delivery note.
+- Receiving appointment.
+- Goods inspection.
+- Quantity verification.
+- Damage recording.
+- Discrepancy management.
+- SKU matching.
+- Barcode scanning.
+- GRN generation.
+- Receiving approval.
+- Put-away instructions.
+
+### Warehouse hierarchy
+
+Warehouse → Zone → Aisle → Rack → Shelf → Bin.
+
+### Inventory records
+
+Each inventory item must have:
+
+- SKU.
+- Barcode.
+- Merchant.
+- Product name.
+- Description.
+- Category.
+- Variant.
+- Weight.
+- Dimensions.
+- Batch number where applicable.
+- Expiry date where applicable.
+- Storage location.
+- Available quantity.
+- Reserved quantity.
+- Picked quantity.
+- Damaged quantity.
+- Quarantined quantity.
+- Returned quantity.
+- In-transit quantity.
+
+### Inventory movements
+
+Every movement must create a permanent transaction record.
+
+Support:
+
+- Receiving.
+- Put-away.
+- Relocation.
+- Picking.
+- Packing.
+- Dispatch.
+- Returns.
+- Stock adjustments.
+- Stocktake.
+- Damage.
+- Write-offs.
+
+Prevent negative stock and require authorisation for sensitive adjustments.
+
+Maintain separate merchant inventory ownership and prevent cross-merchant stock allocation.
+
+# 9. ORDER MANAGEMENT SYSTEM
+
+Build a unified OMS.
+
+### Order sources
+
+Support:
+
+- Manual entry.
+- CSV.
+- Excel.
+- Google Sheets.
+- Shopify.
+- WooCommerce.
+- Amazon.
+- Custom REST APIs.
+- Webhooks.
+- Approved marketplace integrations.
+- ERP integrations.
+
+An integration must not be advertised as active until credentials, configuration and end-to-end tests are completed.
+
+### Order processing
+
+Imported → Validated → Pending Confirmation → Confirmed → Stock Reserved → Picking → Picked → Packing → Packed → Ready for Dispatch → Dispatched → Out for Delivery → Delivered.
+
+Additional statuses:
+
+- Cancelled.
+- On Hold.
+- Failed Delivery.
+- Rescheduled.
+- Returned.
+- Refunded.
+- Address Verification Required.
+- Customer Unreachable.
+
+Implement duplicate detection, SKU validation, quantity validation, address verification, phone validation, COD verification and order audit history.
+
+Imports must be idempotent.
+
+# 10. CALL CENTRE AND CUSTOMER CONFIRMATION
+
+The call centre must be a core operational department.
+
+Build a dedicated interface.
+
+Functions:
+
+- Incoming order queue.
+- Customer telephone details.
+- Order details.
+- Merchant information.
+- Product and quantity.
+- Delivery address.
+- COD amount.
+- Customer confirmation.
+- Address correction.
+- Customer instructions.
+- Rescheduling.
+- Cancellation.
+- Call attempts.
+- Call notes.
+- Call outcomes.
+- Agent assignment.
+- Escalation.
+- Failed delivery follow-up.
+
+Call centre agents must only access the information required for their role.
+
+Support future WhatsApp Business, SMS, email and telephony integrations.
+
+# 11. PICKING, PACKING AND QUALITY CONTROL
+
+### Picking
+
+- Single-order picking.
+- Batch picking.
+- Wave picking.
+- Barcode scanning.
+- Bin location instructions.
+- Quantity confirmation.
+- Missing stock reporting.
+- Picker assignment.
+
+### Packing
+
+- Order verification.
+- Product scanning.
+- Quantity verification.
+- Packaging selection.
+- Weight and dimensions.
+- Quality control.
+- Shipping labels.
+- Packing slips.
+- Parcel photographs where required.
+- Multiple parcels per order.
+
+### Dispatch
+
+- Delivery manifests.
+- Courier assignment.
+- Driver allocation.
+- Vehicle allocation.
+- Delivery zones.
+- Route management.
+- Dispatch scanning.
+- Handover confirmation.
+- Delivery capacity.
+- Dispatch reporting.
+
+# 12. COURIER AND LAST-MILE DELIVERY MANAGEMENT
+
+Build a fully functional courier management division.
+
+NFC must be able to provide courier services independently of its warehouse fulfilment services.
+
+### Courier services
+
+- Same-day delivery where available.
+- Next-day delivery where available.
+- Standard delivery.
+- Express delivery.
+- Corporate courier.
+- Business-to-business delivery.
+- Business-to-consumer delivery.
+- E-commerce parcel delivery.
+- Bulk distribution.
+- Intercity delivery.
+- Nationwide delivery in serviceable locations.
+- Scheduled collections.
+- Reverse logistics.
+- Return-to-sender.
+
+### Courier booking
+
+Create a public courier booking form.
+
+Capture:
+
+- Sender.
+- Pickup location.
+- Recipient.
+- Destination.
+- Parcel description.
+- Quantity.
+- Weight.
+- Dimensions.
+- Delivery urgency.
+- COD requirement.
+- Special instructions.
+
+Generate a quotation or booking reference according to configured operational rules.
+
+### Driver and rider application
+
+Create a mobile-first application with:
+
+- Secure login.
+- Assigned deliveries.
+- Route information.
+- Customer contact details.
+- Delivery instructions.
+- Navigation.
+- OTP confirmation.
+- Photo proof of delivery.
+- Signature where appropriate.
+- Delivery timestamps.
+- COD collection.
+- M-Pesa reference.
+- Failed delivery reasons.
+- Rescheduling.
+- Cash handover.
+- End-of-day reconciliation.
+
+Drivers must not be able to change financial charges or delete collection records.
+
+# 13. SHIPMENT TRACKING
+
+Create a public tracking portal.
+
+Allow tracking by:
+
+- Tracking number.
+- Order reference.
+- Additional verification such as recipient telephone number.
+
+Display:
+
+- Order received.
+- Processing.
+- Confirmed.
+- Packed.
+- Dispatched.
+- In transit.
+- Out for delivery.
+- Delivered.
+- Failed delivery.
+- Rescheduled.
+- Returned.
+
+Display relevant timestamps.
+
+Never reveal merchant-sensitive information, internal warehouse records or private financial data.
+
+# 14. COD AND FINANCIAL MANAGEMENT
+
+This is one of the most important parts of the NFC business model.
+
+Build a complete financial operations module.
+
+### COD management
+
+Capture:
+
+- Merchant.
+- Order.
+- Expected COD amount.
+- Actual collected amount.
+- Collection method.
+- Collector.
+- Collection date.
+- Payment reference.
+- Transaction status.
+- Driver handover.
+- Finance verification.
+- Settlement status.
+
+Support:
+
+- Cash.
+- M-Pesa.
+- Other configured mobile money.
+- Approved digital payment channels.
+
+### Financial workflow
+
+Order Created → COD Confirmed → Delivery Assigned → Payment Collected → Collection Recorded → Driver Reconciliation → Finance Verification → Merchant Ledger Updated → Settlement Statement → Approval → Remittance → Payment Confirmation.
+
+Never record an unverified collection as successfully paid.
+
+### Merchant financial ledger
+
+Maintain individual merchant ledgers.
+
+Separate:
+
+- Merchant collections.
+- NFC service revenue.
+- Delivery charges.
+- Storage fees.
+- Fulfilment fees.
+- Packaging charges.
+- COD fees.
+- Returns charges.
+- Adjustments.
+- Refunds.
+- Taxes.
+- Remittances.
+- Outstanding balances.
+
+Do not mix merchant money with company operating revenue.
+
+Implement an auditable, double-entry-capable accounting architecture.
+
+Financial records must never be silently deleted or overwritten.
+
+# 15. INTERNATIONAL REMITTANCE AND PAYMENT CHANNELS
+
+Create a dedicated international merchant settlement module.
+
+The purpose is to enable overseas merchants to receive their Kenyan sales proceeds without requiring them to travel to Kenya or manage individual local collections.
+
+### Supported and proposed settlement channels
+
+Implement a modular payment and remittance framework for:
+
+1. International bank transfers.
+2. Local bank transfers.
+3. Western Union.
+4. Eversend.
+5. Alipay.
+6. Binance Pay or another approved Binance-supported arrangement.
+7. M-Pesa.
+8. Other supported mobile money services.
+9. Additional regulated international payment providers.
+
+These are requested payment channels, not assumptions that every provider currently supports NFC business payouts in every country.
+
+Each channel must be activated only after the relevant business account, API access, provider approval and compliance requirements are satisfied.
+
+### Merchant settlement preferences
+
+Each merchant should be able to submit:
+
+- Beneficiary name.
+- Beneficiary country.
+- Bank name.
+- Bank account information.
+- SWIFT/BIC where applicable.
+- IBAN where applicable.
+- Mobile money number where supported.
+- Eversend account details where supported.
+- Alipay account details where supported.
+- Western Union beneficiary details where applicable.
+- Approved Binance account or payment reference where lawful.
+- Settlement currency.
+- Preferred remittance channel.
+
+Require verification and finance approval before accepting or changing beneficiary details.
+
+### Settlement processing
+
+Build:
+
+- Settlement period configuration.
+- Settlement batch creation.
+- COD reconciliation.
+- Fee deductions.
+- Outstanding balance calculation.
+- Currency conversion records.
+- Exchange rate recording.
+- Transfer charges.
+- Net payable calculation.
+- Approval workflow.
+- Payment instruction.
+- Payment reference.
+- Transfer confirmation.
+- Failed remittance handling.
+- Reconciliation.
+- Merchant notifications.
+
+Every settlement must have a unique reference.
+
+Maintain the original KES collection amount, applicable conversion rate, converted amount, fees, currency and final remitted amount.
+
+Never use an unrecorded exchange rate.
+
+Never mark a settlement paid merely because an administrator clicked a button.
+
+Require evidence of transfer or provider confirmation.
+
+### International financial compliance
+
+Implement:
+
+- KYC and KYB.
+- Beneficiary verification.
+- AML/CFT controls.
+- Sanctions screening.
+- Transaction monitoring.
+- Suspicious transaction escalation.
+- Jurisdiction restrictions.
+- Currency controls.
+- Audit trails.
+- Approval thresholds.
+
+Specially review jurisdictions with financial sanctions or restricted payment access.
+
+Do not provide cryptocurrency custody or process crypto settlements without appropriate legal and compliance approval.
+
+Where a payment method cannot be used, display its actual availability and provide an approved alternative.
+
+# 16. RETURNS AND REVERSE LOGISTICS
+
+Build a complete returns module.
+
+Functions:
+
+- Return initiation.
+- Return authorisation.
+- Pickup scheduling.
+- Return tracking.
+- Warehouse receiving.
+- Product inspection.
+- Condition grading.
+- Return reason.
+- Restock approval.
+- Quarantine.
+- Damaged goods.
+- Merchant notification.
+- Refund request.
+- Return reconciliation.
+
+Returned inventory must not automatically become available until inspection and the appropriate approval are complete.
+
+# 17. INTERNATIONAL MERCHANT PORTAL
+
+Every merchant must have a secure account.
+
+Dashboard overview:
+
+- Total orders.
+- Pending orders.
+- Orders awaiting confirmation.
+- Orders processing.
+- Dispatched orders.
+- Delivered orders.
+- Failed deliveries.
+- Inventory value and quantities.
+- Low-stock alerts.
+- COD collected.
+- COD outstanding.
+- Available settlement balance.
+- Pending settlements.
+- Recent transactions.
+
+### Merchant functions
+
+- Manage company profile.
+- Manage users.
+- Upload products.
+- Manage SKUs.
+- View warehouse inventory.
+- View stock movements.
+- View incoming shipments.
+- Download GRNs.
+- Import orders.
+- Connect integrations.
+- Track deliveries.
+- View POD.
+- Manage returns.
+- View COD.
+- View invoices.
+- View statements.
+- Select settlement preferences.
+- Download financial reports.
+- Submit support tickets.
+- Access API documentation.
+
+Merchants must only access their own information.
+
+# 18. ADMINISTRATIVE PLATFORM
+
+Build a central operations dashboard.
+
+Modules:
+
+1. Executive Dashboard.
+2. Merchant Management.
+3. CRM and Leads.
+4. Merchant Onboarding.
+5. Warehouse Management.
+6. Inventory.
+7. Receiving.
+8. Order Management.
+9. Call Centre.
+10. Picking and Packing.
+11. Dispatch.
+12. Courier Management.
+13. Drivers and Riders.
+14. Shipment Tracking.
+15. COD Management.
+16. Finance.
+17. International Settlements.
+18. Returns.
+19. Customer Support.
+20. Integrations.
+21. Analytics.
+22. User Management.
+23. CMS.
+24. Settings.
+25. Audit Logs.
+
+The executive dashboard should present business performance using verified operational data.
+
+Do not insert artificial numbers.
+
+# 19. USER ROLES AND PERMISSIONS
+
+Implement role-based access control.
+
+Roles:
+
+- Super Administrator.
+- Company Administrator.
+- Operations Manager.
+- Warehouse Manager.
+- Receiving Officer.
+- Inventory Controller.
+- Picker.
+- Packer.
+- Dispatch Manager.
+- Dispatcher.
+- Courier Manager.
+- Driver/Rider.
+- Call Centre Manager.
+- Call Centre Agent.
+- Finance Manager.
+- Finance Officer.
+- Merchant Account Manager.
+- Merchant Administrator.
+- Merchant Staff.
+- Merchant Finance User.
+- Auditor.
+
+Apply least-privilege access.
+
+Separate operational, administrative and financial permissions.
+
+Require additional approval for:
+
+- Inventory adjustments.
+- COD reconciliation overrides.
+- Merchant beneficiary changes.
+- Settlement approvals.
+- Financial reversals.
+- Sensitive account changes.
+
+# 20. INTEGRATION FRAMEWORK
+
+Create an integration management centre.
+
+Potential integrations:
+
+### E-commerce
+
+- Shopify.
+- WooCommerce.
+- Amazon.
+- Magento.
+- BigCommerce.
+- Wix.
+- PrestaShop.
+- OpenCart.
+- Custom storefronts.
+
+### Data
+
+- Google Sheets.
+- CSV.
+- Excel.
+- REST APIs.
+- Webhooks.
+
+### Payments
+
+- M-Pesa.
+- Configured bank/payment providers.
+- Approved international remittance providers.
+
+### Communications
+
+- WhatsApp Business.
+- SMS.
+- Email.
+- Telephony.
+
+### Mapping
+
+- Google Maps.
+- Geocoding.
+- Routing.
+- GPS.
+
+Each integration must have:
+
+- Connection status.
+- Authentication.
+- Configuration.
+- Field mapping.
+- Test connection.
+- Synchronisation.
+- Logs.
+- Retry mechanism.
+- Error handling.
+- Disconnect and reconnect.
+
+Never expose secret credentials in frontend code.
+
+Do not present an unconfigured integration as connected.
+
+# 21. CRM AND SALES MANAGEMENT
+
+Every public enquiry must automatically create a CRM lead.
+
+Lead fields:
+
+- Contact.
+- Company.
+- Country.
+- Email.
+- Telephone.
+- Website.
+- Business category.
+- Product types.
+- Expected monthly orders.
+- Inventory requirements.
+- Courier requirements.
+- COD requirements.
+- Settlement preferences.
+- Acquisition source.
+- Campaign.
+- Assigned account manager.
+
+Pipeline:
+
+New Lead → Contacted → Qualified → Quotation → Negotiation → Agreement → Verification → Onboarding → Active Merchant.
+
+Support quotations, contracts, follow-ups, tasks, reminders and activity history.
+
+# 22. PUBLIC WEBSITE CMS
+
+Build an administrative CMS for:
+
+- Homepage.
+- Service pages.
+- International merchant pages.
+- Industry pages.
+- Country-specific landing pages where useful.
+- Resources.
+- Blog.
+- FAQs.
+- SEO metadata.
+- Images.
+- Menus.
+- Footer.
+- Contact details.
+- Banners.
+- Case studies.
+
+Provide draft, review and publish workflows.
+
+Never publish unverified company information.
+
+# 23. SEO AND INTERNATIONAL SEARCH VISIBILITY
+
+Optimise NFC for both Kenyan and international search intent.
+
+Core search themes:
+
+- E-commerce fulfilment Kenya.
+- Fulfilment company Nairobi.
+- International fulfilment Kenya.
+- Kenya market entry logistics.
+- 3PL Kenya.
+- Warehousing Nairobi.
+- E-commerce warehouse Kenya.
+- International merchants Kenya.
+- COD fulfilment Kenya.
+- Cash on delivery Kenya.
+- Merchant remittance Kenya.
+- Courier services Kenya.
+- Shopify fulfilment Kenya.
+- WooCommerce fulfilment Kenya.
+- Order fulfilment Nairobi.
+- Inventory management Kenya.
+
+Create dedicated international content for relevant markets.
+
+Do not create thin, duplicate country pages.
+
+Implement:
+
+- Unique titles.
+- Meta descriptions.
+- Canonical URLs.
+- Structured headings.
+- XML sitemap.
+- Robots.txt.
+- Open Graph.
+- Breadcrumbs.
+- Internal links.
+- Optimised images.
+- Schema markup.
+- Mobile optimisation.
+- Core Web Vitals.
+- 301 redirects.
+- 404 handling.
+- Analytics.
+- Search Console readiness.
+
+Clearly distinguish NFC from unrelated businesses using the same initials or similar names.
+
+Use the complete brand name:
+
+**Nairobi Fulfilment Center (NFC).**
+
+# 24. SECURITY AND DATA PROTECTION
+
+Implement:
+
+- Secure authentication.
+- MFA for privileged accounts where supported.
+- Role-based permissions.
+- Merchant tenant isolation.
+- Database access controls.
+- Secure API authentication.
+- Input validation.
+- Rate limiting.
+- Encrypted sensitive data.
+- Secure document storage.
+- Audit logs.
+- Automated backups.
+- Disaster recovery.
+- Session management.
+- Password recovery.
+- Secure webhook verification.
+
+Apply relevant Kenyan data protection requirements and applicable international privacy obligations.
+
+# 25. TECHNICAL IMPLEMENTATION
+
+First inspect the existing project.
+
+Identify:
+
+- Frontend framework.
+- Backend.
+- Database.
+- Authentication.
+- Hosting.
+- Existing routes.
+- Existing APIs.
+- Production functionality.
+- Existing integrations.
+- Database schema.
+- Security policies.
+- Current deployment configuration.
+
+Preserve working functionality and production data.
+
+Preferred architecture:
+
+- React and TypeScript where compatible.
+- PostgreSQL or an appropriate relational database.
+- Secure server-side business logic.
+- REST APIs.
+- Webhooks.
+- Background processing.
+- Object storage.
+- Role-based access.
+- PWA capabilities for mobile operations.
+- Monitoring and error logging.
+
+Use transactional database operations for stock movements, order allocation, COD and settlements.
+
+Use idempotency for imports and payment processing.
+
+Do not replace an existing working backend or database without a documented migration plan and explicit approval.
+
+Do not use browser local storage as a permanent business database.
+
+# 26. IMPLEMENTATION PHASES
+
+Build in controlled phases.
+
+### PHASE 1 — CORPORATE FOUNDATION
+
+- Project audit.
+- Brand system.
+- Corporate website.
+- Homepage.
+- International merchant landing page.
+- Service pages.
+- Contact and quote forms.
+- SEO.
+- CMS.
+- CRM leads.
+
+### PHASE 2 — MERCHANT MANAGEMENT
+
+- Merchant onboarding.
+- KYC/KYB.
+- Merchant accounts.
+- Merchant portal.
+- Merchant contracts.
+- Pricing agreements.
+- User permissions.
+
+### PHASE 3 — WAREHOUSE AND INVENTORY
+
+- Receiving.
+- GRNs.
+- Barcode management.
+- SKU catalogue.
+- Storage locations.
+- Stock ledger.
+- Stock movements.
+- Stocktakes.
+- Inventory reporting.
+
+### PHASE 4 — ORDER MANAGEMENT AND FULFILMENT
+
+- Order intake.
+- Integrations.
+- Call centre.
+- Customer confirmation.
+- Picking.
+- Packing.
+- Quality control.
+- Dispatch.
+
+### PHASE 5 — COURIER OPERATIONS
+
+- Courier bookings.
+- Delivery zones.
+- Driver application.
+- Route allocation.
+- Tracking.
+- POD.
+- Failed delivery.
+- Returns.
+
+### PHASE 6 — FINANCIAL OPERATIONS
+
+- COD collection.
+- Cash handover.
+- Reconciliation.
+- Merchant ledger.
+- Invoicing.
+- Settlement statements.
+- Bank remittance.
+- Mobile money.
+- International payment adapters.
+- Financial approvals.
+
+### PHASE 7 — ENTERPRISE EXPANSION
+
+- Additional e-commerce integrations.
+- ERP integrations.
+- Advanced analytics.
+- Route optimisation.
+- Automation.
+- Multi-warehouse support.
+- Advanced international settlement capabilities.
+
+# 27. END-TO-END ACCEPTANCE TESTS
+
+Do not declare the platform complete until the following workflows have been tested.
+
+1. An international merchant submits an application.
+2. The CRM creates a lead.
+3. The merchant completes verification.
+4. A quotation and agreement are recorded.
+5. An inbound shipment is registered.
+6. Goods are received and a GRN generated.
+7. Inventory is allocated to the correct merchant.
+8. Products appear in the merchant portal.
+9. Orders are imported without duplication.
+10. Customer confirmation is completed.
+11. Inventory is reserved.
+12. Orders are picked and packed.
+13. Dispatch is recorded.
+14. A courier receives the delivery assignment.
+15. Delivery is completed with POD.
+16. COD is collected and recorded.
+17. The driver completes reconciliation.
+18. Finance verifies the collection.
+19. The merchant ledger is updated.
+20. A settlement statement is generated.
+21. A settlement is approved and remitted.
+22. The transfer is verified against evidence.
+23. The merchant receives a notification.
+24. A failed delivery can be returned and restocked correctly.
+25. One merchant cannot access another merchant's information.
+26. Failed integrations are logged and retryable.
+27. Public tracking exposes only permitted information.
+
+# 28. IMPLEMENTATION GOVERNANCE
+
+Work on the existing project, not an invented replacement.
+
+Before modifying the system:
+
+1. Audit the existing application.
+2. Identify completed functionality.
+3. Identify incomplete functionality.
+4. Identify missing modules.
+5. Identify technical risks.
+6. Document dependencies.
+7. Present the implementation plan.
+
+Preserve production records, existing routes, integrations and working business processes.
+
+Do not rebuild functioning modules unnecessarily.
+
+Do not create decorative buttons.
+
+Do not simulate successful transactions.
+
+Do not fabricate data.
+
+Do not expose credentials.
+
+Do not claim an integration is live without testing.
+
+After each phase, report:
+
+- Completed.
+- Partially implemented.
+- Not implemented.
+- Awaiting credentials.
+- Awaiting external provider approval.
+- Tested and verified.
+- Outstanding issues.
+
+# 29. FINAL BUSINESS OBJECTIVE
+
+The ultimate goal is to establish Nairobi Fulfilment Center as an international e-commerce infrastructure partner connecting the global merchant to the Kenyan consumer.
+
+An entrepreneur in China, Nigeria, Ghana, the United States, Ukraine, Russia, Tunisia, Morocco, Senegal, Benin or anywhere else should be able to approach NFC, complete onboarding, send inventory to Nairobi, connect their online store, manage sales remotely, monitor stock, fulfil customer orders, deliver throughout serviceable Kenyan locations, collect COD, reconcile finances and receive approved settlements through an available international payment channel.
+
+The merchant should not need to independently establish a Kenyan warehouse, fulfilment department, call centre or courier fleet.
+
+NFC should provide the connected operational infrastructure.
+
+**NAIROBI FULFILMENT CENTER**
+
+**STORE • FULFIL • DELIVER**
+
+**Your Gateway to the Kenyan E-Commerce Market.**
